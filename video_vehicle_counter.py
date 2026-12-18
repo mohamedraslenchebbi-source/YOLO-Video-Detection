@@ -169,7 +169,6 @@ try:
                 # Calculate object center
                 center_x = int((x1 + x2) / 2)
                 center_y = int((y1 + y2) / 2)
-
                 # Draw center point
                 cv2.circle(
                     annotated_frame,
